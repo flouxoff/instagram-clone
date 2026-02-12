@@ -10,10 +10,10 @@ Créer un clone fonctionnel complet d'Instagram avec toutes les fonctionnalités
 instagram-clone/
 ├── backend/                    # Serveur Node.js
 │   ├── src/
-│   │   ├── config/            # Configuration
+│   │   ├── config/            # Configuration (DB, Cloudinary)
 │   │   ├── controllers/       # Contrôleurs
 │   │   ├── middleware/         # Middleware d'auth
-│   │   ├── models/             # Modèles MongoDB
+│   │   ├── models/             # Modèles MongoDB (User, Post, Story, Message, Conversation, Notification)
 │   │   ├── routes/             # Routes API
 │   │   ├── utils/              # Utilitaires
 │   │   └── socket/             # WebSocket pour messaging

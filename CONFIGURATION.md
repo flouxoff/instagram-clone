@@ -146,7 +146,7 @@ Cloudinary est utilisé pour héberger les images et vidéos.
 
 1. Allez sur [Cloudinary.com](https://cloudinary.com)
 
-2. Créez un compte gratuit
+2. Créez un compte gratuit (click "Sign Up For Free")
 
 3. Sélectionnez "Free" comme plan
 
