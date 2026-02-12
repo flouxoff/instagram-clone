@@ -1,0 +1,384 @@
+/* ========================================
+   Messages Page Styles
+   ======================================== */
+
+.messages-container {
+  display: flex;
+  min-height: 100vh;
+  background-color: white;
+}
+
+.messages-main {
+  flex: 1;
+  display: flex;
+  margin-left: 245px;
+  height: 100vh;
+}
+
+/* Messages List */
+.messages-list {
+  width: 350px;
+  border-right: 1px solid var(--border-color);
+  display: flex;
+  flex-direction: column;
+}
+
+.messages-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px;
+  border-bottom: 1px solid var(--border-color);
+  position: relative;
+}
+
+.messages-header h1 {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.messages-header button {
+  position: absolute;
+  right: 15px;
+  font-size: 24px;
+  padding: 5px;
+}
+
+/* New Message Section */
+.new-message-section {
+  padding: 10px 15px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.new-message-section input {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.new-message-section input:focus {
+  border-color: var(--primary-color);
+}
+
+/* Conversations List */
+.conversations-list {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.conversation-item {
+  display: flex;
+  align-items: center;
+  padding: 10px 15px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.conversation-item:hover {
+  background-color: var(--background-color);
+}
+
+.conversation-item.active {
+  background-color: #efefef;
+}
+
+.conversation-avatar {
+  position: relative;
+  width: 56px;
+  height: 56px;
+  margin-right: 12px;
+  flex-shrink: 0;
+}
+
+.conversation-avatar img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.online-indicator {
+  position: absolute;
+  bottom: 2px;
+  right: 2px;
+  width: 14px;
+  height: 14px;
+  background-color: #22c55e;
+  border: 2px solid white;
+  border-radius: 50%;
+}
+
+.online-indicator.small {
+  width: 10px;
+  height: 10px;
+  bottom: 0;
+  right: 0;
+}
+
+.conversation-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.conversation-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 4px;
+}
+
+.conversation-username {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.conversation-time {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.conversation-preview {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.conversation-preview p {
+  flex: 1;
+  margin: 0;
+  font-size: 14px;
+  color: var(--text-secondary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.unread-badge {
+  min-width: 20px;
+  height: 20px;
+  padding: 0 6px;
+  background-color: var(--primary-color);
+  color: white;
+  border-radius: 10px;
+  font-size: 12px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Chat Area */
+.chat-area {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.chat-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 20px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.chat-user-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+}
+
+.chat-avatar {
+  position: relative;
+  width: 40px;
+  height: 40px;
+}
+
+.chat-avatar img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.chat-username {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.chat-actions {
+  display: flex;
+  gap: 16px;
+}
+
+.chat-actions button {
+  font-size: 20px;
+  padding: 5px;
+}
+
+/* Chat Messages */
+.chat-messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.chat-message {
+  display: flex;
+  max-width: 60%;
+}
+
+.chat-message.sent {
+  align-self: flex-end;
+}
+
+.chat-message.received {
+  align-self: flex-start;
+}
+
+.message-content {
+  padding: 10px 14px;
+  border-radius: 22px;
+  max-width: 100%;
+}
+
+.chat-message.sent .message-content {
+  background-color: #efefef;
+}
+
+.chat-message.received .message-content {
+  background-color: #efefef;
+}
+
+.message-content p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.message-time {
+  display: block;
+  font-size: 10px;
+  color: var(--text-secondary);
+  margin-top: 4px;
+}
+
+.message-status {
+  font-size: 10px;
+  margin-left: 4px;
+}
+
+.message-status {
+  color: var(--primary-color);
+}
+
+/* Chat Input */
+.chat-input {
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+  border-top: 1px solid var(--border-color);
+  gap: 12px;
+}
+
+.emoji-btn {
+  font-size: 24px;
+  padding: 5px;
+}
+
+.chat-input input {
+  flex: 1;
+  padding: 10px 14px;
+  border: 1px solid var(--border-color);
+  border-radius: 22px;
+  font-size: 14px;
+  outline: none;
+}
+
+.chat-input input:focus {
+  border-color: var(--primary-color);
+}
+
+.send-btn {
+  font-size: 20px;
+  color: var(--primary-color);
+  padding: 5px 10px;
+}
+
+.send-btn:disabled {
+  color: #a8d8ff;
+  cursor: default;
+}
+
+/* No Chat Selected */
+.no-chat-selected {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 40px;
+}
+
+.no-chat-selected h2 {
+  font-size: 28px;
+  font-weight: 300;
+  margin-bottom: 15px;
+}
+
+.no-chat-selected p {
+  font-size: 16px;
+  color: var(--text-secondary);
+  margin-bottom: 25px;
+}
+
+/* ========================================
+   Responsive
+   ======================================== */
+
+@media (max-width: 935px) {
+  .messages-main {
+    margin-left: 72px;
+  }
+
+  .messages-list {
+    width: 300px;
+  }
+}
+
+@media (max-width: 640px) {
+  .messages-main {
+    margin-left: 0;
+    height: calc(100vh - 60px);
+  }
+
+  .messages-list {
+    width: 100%;
+    border-right: none;
+  }
+
+  .chat-area {
+    display: none;
+  }
+
+  .chat-area.active {
+    display: flex;
+    position: fixed;
+    top: 60px;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: white;
+    z-index: 100;
+  }
+}
