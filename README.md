@@ -120,7 +120,7 @@ npm install
 # Créer le fichier .env
 cp .env.example .env
 
-# Éditer le fichier .env avec vos配置
+# Éditer le fichier .env
 # - MONGODB_URI: votre connexion MongoDB
 # - JWT_SECRET: votre secret JWT
 # - CLOUDINARY_*: vos clés Cloudinary (optionnel pour les médias)
